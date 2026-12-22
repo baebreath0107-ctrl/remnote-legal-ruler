@@ -1,0 +1,27 @@
+{
+  "name": "bae-legal-ruler",
+  "version": "0.1.1",
+  "description": "Read-only RemNote document navigation ruler",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/model.test.mjs && node tests/dom.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remnote/plugin-sdk": "^0.0.46",
+    "esbuild": "^0.25.12",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.95",
+    "@types/react-dom": "^17.0.26",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.8.3"
+  },
+  "private": true
+}

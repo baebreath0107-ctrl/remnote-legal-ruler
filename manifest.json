@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 1,
+  "id": "bae-legal-ruler",
+  "name": "法律筆記定位尺",
+  "author": "Bae",
+  "repoUrl": "https://github.com/baebreath0107-ctrl/remnote-legal-ruler",
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 1
+  },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "唯讀法條與章節定位尺。點選或拖曳預覽位置，放開跳至相應筆記。",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ],
+  "unlisted": true
+}

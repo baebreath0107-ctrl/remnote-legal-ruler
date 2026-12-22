@@ -1,0 +1,4 @@
+node_modules/
+dist/
+tests/harness.js
+tests/harness.css

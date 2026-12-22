@@ -1,0 +1,12 @@
+import React from 'react';
+import ReactDOM from 'react-dom';
+import {Ruler} from '../src/ruler.jsx';
+const make=(id,text,children=[])=>({_id:id,text:[text],children,async getFontSize(){return id==='h'?'H1':undefined},async openRemInContext(root){window.jumps.push({id,root});window.focus=id;}});
+const root=make('root','模擬法律筆記',['a','h','b','c','d']);
+const items=[make('a','第一編 總則'),make('h','第一章 法院'),make('b','§ 184 侵權行為'),make('c','第1059條之1'),make('d','普通段落，測試不需要標題。')];
+root.getDescendants=async()=>items;
+const root2=make('root2','下一份文件',['z']); const z=make('z','§ 249');root2.getDescendants=async()=>[z];
+const all=new Map([root,root2,...items,z].map(r=>[r._id,r]));
+window.jumps=[];window.focus=null;window.docId='root';
+window.mockPlugin={window:{getLastFocusedPane:async()=>'pane1',getFocusedPaneId:async()=>'pane1',getOpenPaneRemId:async()=>window.docId,setFocusedPaneId:async()=>{},closeFloatingWidget:async()=>{window.closed=true}},rem:{findOne:async id=>all.get(id)},focus:{getFocusedRem:async()=>all.get(window.focus)},widget:{getWidgetContext:async()=>({floatingWidgetId:'x'})}};
+ReactDOM.render(<Ruler floating/>,document.getElementById('root'));
