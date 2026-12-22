@@ -7,10 +7,10 @@
   "version": {
     "major": 0,
     "minor": 1,
-    "patch": 1
+    "patch": 2
   },
   "theme": [],
-  "enableOnMobile": false,
+  "enableOnMobile": true,
   "description": "唯讀法條與章節定位尺。點選或拖曳預覽位置，放開跳至相應筆記。",
   "requestNative": false,
   "requiredScopes": [

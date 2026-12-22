@@ -25,3 +25,21 @@ html,body,#root{margin:0;padding:0;min-height:0;width:100%;background:transparen
 .lr-percent{font-size:11px;font-variant-numeric:tabular-nums;font-weight:600}
 .lr-label{font-size:9px;max-width:100%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
 .lr-empty{font-size:10px;max-width:40px;line-height:1.5;overflow-wrap:anywhere;text-align:center;margin-top:10px}
+/* Touch-sized controls without covering the note with a wide sidebar. */
+.lr.popup{width:100%;max-width:112px;height:min(410px,calc(100vh - 4px));background:var(--fill);border-radius:7px}
+.lr.popup .lr-tick span{max-width:84px;font-size:11px}
+.lr.popup .lr-top{height:44px}
+.lr.popup .lr-top button{min-width:44px}
+.lr-launcher{display:flex;gap:4px;justify-content:flex-end;align-items:center;height:44px;padding:0 8px;font:12px system-ui,sans-serif;color:#526e83}
+.lr-launcher button{height:42px;min-width:44px;border:1px solid #8299aa;border-radius:7px;background:transparent;color:inherit;padding:0 9px;font:inherit;touch-action:manipulation}
+.lr-launcher button:disabled{opacity:.55}
+@media(prefers-color-scheme:dark){.lr-launcher{color:#adc4d5}}
+@media(pointer:coarse){
+ .lr{width:56px;font-size:12px}
+ .lr.floating{height:min(414px,calc(100vh - 4px))}
+ .lr.floating .lr-top{height:88px;flex-direction:column;align-items:center}
+ .lr.floating .lr-top button{width:44px;height:44px;font-size:19px;flex:none}
+ .lr-tick span{font-size:11px;max-width:40px}
+ .lr-info{height:44px}
+ .lr.popup .lr-top button{min-height:44px}
+}
